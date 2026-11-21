@@ -19,7 +19,7 @@ tags = [
 draft = false
 +++
 
-# Overview
+## Overview
 
 - **Attacker IP:** `10.10.10.2`
 - **Target Machine IP:** `10.10.10.26`
@@ -30,7 +30,7 @@ The objective was to enumerate the target, identify exposed services, gain initi
 
 ---
 
-# Port Scanning
+## Port Scanning
 
 ## RustScan
 
@@ -65,7 +65,7 @@ Anonymous FTP immediately stood out as the most promising attack surface.
 
 ---
 
-# Enumeration
+## Enumeration
 
 ## FTP
 
@@ -149,7 +149,7 @@ joesph : wealthiest
 
 ---
 
-# Initial Access
+## Initial Access
 
 Using the recovered credentials, I successfully logged in through SSH.
 
@@ -162,7 +162,7 @@ Password: wealthiest
 
 ---
 
-# Privilege Escalation
+## Privilege Escalation
 
 ## joesph → root
 
@@ -212,7 +212,7 @@ Verifying the current user confirmed successful privilege escalation to root
 
 ---
 
-# Credentials
+## Credentials
 
 ```text
 joesph:wealthiest
@@ -220,7 +220,7 @@ joesph:wealthiest
 
 ---
 
-# Flags
+## Flags
 
 ```text
 user:HMV{37q3p33CsMJgJQbrbYZMUFfTu}

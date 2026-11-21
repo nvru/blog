@@ -60,7 +60,7 @@ Only SSH and HTTP were exposed, so I focused on web enumeration first.
 
 ---
 
-# Web Enumeration
+## Web Enumeration
 
 ## HTTP (Port 80)
 
@@ -154,7 +154,7 @@ A process command line exposed the user's password:
 
 ---
 
-# Initial Access
+## Initial Access
 
 Using the recovered credentials:
 
@@ -169,7 +169,7 @@ SSH access was successful.
 
 ---
 
-# Privilege Escalation
+## Privilege Escalation
 
 ## sudo Enumeration
 
@@ -258,7 +258,7 @@ After restoring the output, the root shell was fully usable and the flags and cr
 
 ---
 
-# Credentials
+## Credentials
 
 ![Flags and passwords](/images/hmv/yuan114/flags_passwd.png)
 
@@ -269,7 +269,7 @@ root:6aq56zxVseLt7oApVBc1
 
 ---
 
-# Flags
+## Flags
 
 ## User Flag
 

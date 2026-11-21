@@ -18,7 +18,7 @@ draft = false
 
 ---
 
-# Port Scanning
+## Port Scanning
 
 ## RustScan
 
@@ -74,7 +74,7 @@ Running: Linux 4.X|5.X, MikroTik RouterOS 7.X
 
 ---
 
-# Enumeration
+## Enumeration
 
 ## HTTP (Port 80)
 
@@ -106,7 +106,7 @@ After performing directory brute force, a file named `cat.jpg` was discovered.
 
 ---
 
-# Image Analysis
+## Image Analysis
 
 After downloading the image, I tried:
 
@@ -161,7 +161,7 @@ missyred
 
 ---
 
-# SSH Access
+## SSH Access
 
 Using the discovered username, I attempted an SSH brute force attack using Hydra.
 
@@ -185,7 +185,7 @@ Successfully logging in through SSH:
 
 ---
 
-# Privilege Escalation
+## Privilege Escalation
 
 ## missyred to kings
 
@@ -246,7 +246,7 @@ Running the script with sudo resulted in a root shell.
 
 ---
 
-# Credentials
+## Credentials
 
 ```text
 missyred:iloveyou
@@ -254,7 +254,7 @@ missyred:iloveyou
 
 ---
 
-# Flags
+## Flags
 
 ```text
 user:f4e690f638c01bd8a19fb1349d40519c

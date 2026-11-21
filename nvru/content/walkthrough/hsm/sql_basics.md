@@ -15,7 +15,7 @@ tags = [
 draft = false
 +++
 
-# Hack Smarter - SQL Fundamentals Lab Walkthrough
+## Hack Smarter - SQL Fundamentals Lab Walkthrough
 
 In this lab, the objective was to complete four SQL missions by interacting directly with a live SQLite database. Rather than exploiting a vulnerable application, this exercise focused on understanding how SQL works from the database administrator's perspective.
 

@@ -21,6 +21,9 @@ draft = false
 
 ## Overview
 
+- **Platform**: `Vulnyx`
+- **Difficulty**: `Low`
+- **OS**: `Linux`
 - **Attacker IP:** `10.10.10.2`
 - **Target Machine IP:** `10.10.10.3`
 

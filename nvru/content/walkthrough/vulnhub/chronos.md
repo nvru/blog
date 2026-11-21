@@ -18,7 +18,7 @@ tags = [
 draft = false
 +++
 
-# Chronos - Walkthrough
+## Chronos - Walkthrough
 
 ## Overview
 
@@ -74,7 +74,7 @@ Only SSH and Apache were publicly accessible, so web enumeration became the next
 
 ---
 
-# Enumeration
+## Enumeration
 
 ## Apache Web Server
 
@@ -221,7 +221,7 @@ Executing the command immediately spawned a root shell, completing the privilege
 
 ---
 
-# Flags
+## Flags
 
 ```text
 user.txt

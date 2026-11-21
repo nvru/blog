@@ -16,7 +16,7 @@ tags = [
 draft = false
 +++
 
-# Overview
+## Overview
 
 - **Attacker IP:** `10.10.10.2`
 - **Target Machine IP:** `10.10.10.24`
@@ -27,7 +27,7 @@ The objective was to enumerate the target, identify exposed services, gain initi
 
 ---
 
-# Port Scanning
+## Port Scanning
 
 ## RustScan
 
@@ -54,7 +54,7 @@ SSH immediately became an interesting target because Nmap revealed the username 
 
 ---
 
-# Enumeration
+## Enumeration
 
 ## HTTP
 
@@ -92,7 +92,7 @@ Because Nmap had already disclosed the username **moksha**, I decided to attempt
 
 ---
 
-# Initial Access
+## Initial Access
 
 ## SSH Brute Force
 
@@ -117,7 +117,7 @@ Using the recovered credentials, SSH authentication succeeded.
 
 ---
 
-# Privilege Escalation
+## Privilege Escalation
 
 ## Enumeration
 
@@ -222,7 +222,7 @@ provided a root shell.
 
 ---
 
-# Credentials
+## Credentials
 
 ```text
 moksha:hannah
@@ -230,7 +230,7 @@ moksha:hannah
 
 ---
 
-# Flags
+## Flags
 
 ```text
 user:HMVGGHFWP2023

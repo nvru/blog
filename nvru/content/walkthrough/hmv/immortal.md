@@ -17,7 +17,7 @@ tags = [
 draft = false
 +++
 
-# Overview
+## Overview
 
 - **Attacker IP:** `10.10.10.2`
 - **Target Machine IP:** `10.10.10.20`
@@ -334,7 +334,7 @@ Sadly, no magic immortality formula was found. It was only a small message left 
 
 ---
 
-# Credentials
+## Credentials
 
 ```text
 Web:
@@ -346,7 +346,7 @@ password: kevcjnsgii
 
 ---
 
-# Flags
+## Flags
 
 ```text
 user:nothinglivesforever

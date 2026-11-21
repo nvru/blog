@@ -18,7 +18,7 @@ draft = false
 
 ---
 
-# Port Scanning
+## Port Scanning
 
 ## RustScan
 
@@ -61,7 +61,7 @@ Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
 
 ---
 
-# Enumeration
+## Enumeration
 
 ## mDNS Service Discovery
 
@@ -97,7 +97,7 @@ The scan identified **UDP port 5353** running **mDNS (Zeroconf)**. By enumeratin
 
 ---
 
-# SSH Access
+## SSH Access
 
 ```bash
 ssh user@10.10.10.4
@@ -106,7 +106,7 @@ ssh user@10.10.10.4
 
 ---
 
-# Privilege Escalation
+## Privilege Escalation
 
 After obtaining a shell as the `user` account, I first checked whether the user had any `sudo` privileges.
 
@@ -160,7 +160,7 @@ With root privileges obtained, I was able to read the root flag.
 
 ---
 
-# Credentials
+## Credentials
 
 ## SSH
 
@@ -170,7 +170,7 @@ user : Aroipo902!
 
 ---
 
-# Flags
+## Flags
 
 ```text
 user flag : 87e9d005abf182cf3ab905d009c90e3e49e1b1049862de64ae2f94c76ddec3bd

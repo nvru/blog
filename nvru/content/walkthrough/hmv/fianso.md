@@ -17,7 +17,7 @@ tags = [
 draft = false
 +++
 
-# Overview
+## Overview
 
 - **Platform:** HackMyVM
 - **Difficulty:** Hard
@@ -209,7 +209,7 @@ This spawned a root shell.
 
 ---
 
-# Credentials
+## Credentials
 
 ```text
 Harness Password

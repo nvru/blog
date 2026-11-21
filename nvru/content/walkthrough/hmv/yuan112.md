@@ -27,7 +27,7 @@ The objective was to enumerate the target, identify an XML External Entity (XXE)
 
 ---
 
-# Port Scanning
+## Port Scanning
 
 ## RustScan
 
@@ -47,7 +47,7 @@ Only SSH and an Apache web server were exposed, so I began with web enumeration.
 
 ---
 
-# Enumeration
+## Enumeration
 
 ## HTTP Enumeration
 
@@ -131,7 +131,7 @@ KQNPHFqG6mJHcYJossIe
 
 ---
 
-# Initial Access
+## Initial Access
 
 Using the recovered credentials:
 
@@ -146,7 +146,7 @@ I successfully authenticated over SSH.
 
 ---
 
-# Privilege Escalation
+## Privilege Escalation
 
 ## tuf → root
 
@@ -221,7 +221,7 @@ Executing the crafted payload resulted in arbitrary file access as root and ulti
 
 ---
 
-# Credentials
+## Credentials
 
 ```text
 tuf:KQNPHFqG6mJHcYJossIe
@@ -231,7 +231,7 @@ root:OArZQcW05k5QmPX8lKQ7
 
 ---
 
-# Flags
+## Flags
 
 ```text
 user:flag{user-b1e12c74f19aac8e57f6fca1ff472905}

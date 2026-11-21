@@ -18,7 +18,7 @@ draft = false
 
 ---
 
-# Port Scanning
+## Port Scanning
 
 ## RustScan
 
@@ -72,7 +72,7 @@ PORT   STATE SERVICE VERSION
 
 ---
 
-# Enumeration
+## Enumeration
 
 ## HTTP (Port 80)
 
@@ -156,7 +156,7 @@ Password: iloveyou
 
 ---
 
-# Web Access
+## Web Access
 
 Successfully logged into the web application as **kevin**.
 
@@ -193,7 +193,7 @@ hwvhysntovtanj.password
 
 ---
 
-# SSH Access
+## SSH Access
 
 Successfully logged into SSH using the **kevin** account.
 
@@ -201,7 +201,7 @@ Successfully logged into SSH using the **kevin** account.
 
 ---
 
-# Privilege Escalation
+## Privilege Escalation
 
 After obtaining access as the **rijaba** user, I enumerated the user's `sudo` permissions using:
 
@@ -255,7 +255,7 @@ To prevent this issue:
 
 ---
 
-# Credentials
+## Credentials
 
 ## Web
 
@@ -272,7 +272,7 @@ rijaba : ILoveJabita
 
 ---
 
-# Flags
+## Flags
 
 ```text
 user flag : UnbelievableHumble

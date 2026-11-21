@@ -27,7 +27,7 @@ The objective was to enumerate the target, identify exposed services, obtain ini
 
 ---
 
-# Port Scanning
+## Port Scanning
 
 ## RustScan
 
@@ -47,7 +47,7 @@ Only SSH and HTTP were exposed, so I began enumerating the web application.
 
 ---
 
-# Enumeration
+## Enumeration
 
 ## HTTP Enumeration
 
@@ -110,7 +110,7 @@ Since SSH was the only authentication service exposed on the machine, these cred
 
 ---
 
-# Initial Access
+## Initial Access
 
 Using the recovered credentials:
 
@@ -125,7 +125,7 @@ I successfully authenticated via SSH.
 
 ---
 
-# Privilege Escalation
+## Privilege Escalation
 
 ## welcome → root
 
@@ -233,7 +233,7 @@ After gaining root access, I recovered the root password from `/root`.
 
 ---
 
-# Credentials
+## Credentials
 
 ```text
 welcome:mMOq2WWONQiiY8TinSRF
@@ -243,7 +243,7 @@ root:9R3dosCkcEA3OQIzCoYO
 
 ---
 
-# Flags
+## Flags
 
 ```text
 user:flag{user-21539141ad1bc8ab9d26420aecb2415b}

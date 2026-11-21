@@ -18,7 +18,7 @@ tags = [
 draft = false
 +++
 
-# Overview
+## Overview
 
 - **Platform:** HackMyVM
 - **Difficulty:** Medium
@@ -30,7 +30,7 @@ The objective was to enumerate the exposed services, obtain an initial foothold 
 
 ---
 
-# Enumeration
+## Enumeration
 
 ## Host Discovery
 
@@ -99,7 +99,7 @@ While enumerating further, I discovered that the private key itself was also exp
 
 ---
 
-# Initial Access
+## Initial Access
 
 Using the downloaded private key to authenticate as `tula`, SSH prompted for the key's passphrase.
 
@@ -115,7 +115,7 @@ successfully authenticated the session.
 
 ---
 
-# Privilege Escalation
+## Privilege Escalation
 
 ## Tula → lula
 
@@ -228,13 +228,13 @@ Saving the key locally and authenticating as `root` provided full administrative
 
 ---
 
-# Root
+## Root
 
 ![Root](/images/hmv/away/root.png)
 
 ---
 
-# Credentials
+## Credentials
 
 ```text
 SSH Key
@@ -245,7 +245,7 @@ Passphrase: Theclockisticking
 
 ---
 
-# Flags
+## Flags
 
 ## User
 
@@ -261,7 +261,7 @@ HMVNYDWAPOQNDYUBNI
 
 ---
 
-# Attack Path
+## Attack Path
 
 ```text
 Host Discovery
@@ -287,7 +287,7 @@ SSH Login as root
 
 ---
 
-# References
+## References
 
 - [GTFOBins – more](https://gtfobins.github.io/gtfobins/more/)
 - [Webhook – Aikes Docs](https://docs.aikedejongste.nl/linux-utils/webhook.html)
