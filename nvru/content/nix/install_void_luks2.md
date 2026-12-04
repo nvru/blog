@@ -342,37 +342,54 @@ chmod 0400 /etc/doas.conf
 
 ## 8. Bootloader (GRUB)
 
-Install GRUB for UEFI:
+### Install GRUB
 
 ```bash
 xbps-install grub-x86_64-efi
 grub-install --target=x86_64-efi --efi-directory=/efi --bootloader-id="Void"
 ```
 
-> **Note:** For BIOS/MBR, install `grub` and run `grub-install /dev/sdX` instead.
+> **Note:** On BIOS/MBR, install `grub` and run `grub-install /dev/sdX` instead.
 
-### Kernel Command Line
+### Kernel command line
 
-Tell the initramfs which LUKS2 container holds the root filesystem:
+Tell the initramfs which LUKS2 container holds the root filesystem and which Btrfs subvolume to mount as root:
 
 ```bash
 LUKS_UUID=$(blkid -s UUID -o value /dev/sdX3)
-sed -i "s|^#\?GRUB_CMDLINE_LINUX_DEFAULT=\"\(.*\)\"|GRUB_CMDLINE_LINUX_DEFAULT=\"\1 rd.luks.uuid=$LUKS_UUID\"|" /etc/default/grub
+
+# SSD/NVMe: allow TRIM through the encrypted mapping
+DISCARD=" rd.luks.allow-discards=$LUKS_UUID"
+# HDD: DISCARD=""
+
+GRUB_CMDLINE_DEFAULT="root=/dev/mapper/luks-$LUKS_UUID rd.luks.uuid=$LUKS_UUID${DISCARD} rootflags=subvol=@ rw quiet splash loglevel=3"
+sed -i "s|^GRUB_CMDLINE_LINUX_DEFAULT=.*|GRUB_CMDLINE_LINUX_DEFAULT=\"$GRUB_CMDLINE_DEFAULT\"|" /etc/default/grub
 ```
 
-Verify the result:
+`rd.luks.allow-discards` takes the **LUKS container** UUID (from `$LUKS_UUID`), not the Btrfs UUID. It passes TRIM requests through the encrypted mapping, matching `discard=async` in `BTRFS_OPTS`. Use it on SSD/NVMe only; on HDD set `DISCARD=""` — TRIM does not apply, and allowing discards only exposes free-block information through the encryption layer.
+
+Resulting line on an SSD (UUIDs are placeholders):
+
+```text
+GRUB_CMDLINE_LINUX_DEFAULT="root=/dev/mapper/luks-00000000-0000-0000-0000-000000000000 rd.luks.uuid=00000000-0000-0000-0000-000000000000 rd.luks.allow-discards=00000000-0000-0000-0000-000000000000 rootflags=subvol=@ rw quiet splash loglevel=3"
+```
+
+On an HDD, the same line without `rd.luks.allow-discards=...`:
+
+```text
+GRUB_CMDLINE_LINUX_DEFAULT="root=/dev/mapper/luks-00000000-0000-0000-0000-000000000000 rd.luks.uuid=00000000-0000-0000-0000-000000000000 rootflags=subvol=@ rw quiet splash loglevel=3"
+```
+
+> **Note:** `GRUB_ENABLE_CRYPTODISK` is not needed because `/boot` is unencrypted.
+
+### Generate configuration
+
+Verify the command line, then regenerate `grub.cfg`:
 
 ```bash
 grep GRUB_CMDLINE_LINUX_DEFAULT /etc/default/grub
-```
-
-Generate the GRUB configuration:
-
-```bash
 grub-mkconfig -o /boot/grub/grub.cfg
 ```
-
-> **Note:** `GRUB_ENABLE_CRYPTODISK` is not required here because `/boot` is unencrypted.
 
 ---
 

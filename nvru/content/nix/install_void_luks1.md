@@ -328,14 +328,16 @@ Generate `/etc/fstab`:
 
 ## 8. Bootloader (GRUB)
 
-Add these options to `/etc/default/grub`:
+Add these options to `/etc/default/grub` to enable GRUB's LUKS1 decryption and dracut's automatic volume unlock:
 
 ```text
 GRUB_CMDLINE_LINUX="rd.auto=1 rd.luks.allow-discards"
 GRUB_ENABLE_CRYPTODISK=y
 ```
 
-Or just copy and paste this whole file:
+> `rd.luks.allow-discards` enables TRIM passthrough and should only be used on SSD targets. Remove it from the `GRUB_CMDLINE_LINUX` value on HDD systems.
+
+Alternatively, replace `/etc/default/grub` in full:
 
 ```text
 #
