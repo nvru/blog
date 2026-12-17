@@ -171,7 +171,7 @@ reflector --save /etc/pacman.d/mirrorlist --protocol https --latest 7 --sort rat
 
 ```bash
 pacman -Sy rate-mirrors
-rate-mirrors arch | tee /etc/pacman.d/mirrorlist
+rate-mirrors --allow-root arch | tee /etc/pacman.d/mirrorlist
 ```
 
 Bootstrap the base system (`linux` and `linux-lts` provide the latest stable and LTS kernels):
